@@ -1,0 +1,38 @@
+TEST CASE 1
+Input:
+5
+
+Expected Output:
+Sum of first 5 numbers = 15
+
+
+TEST CASE 2
+Input:
+10
+
+Expected Output:
+Sum of first 10 numbers = 55
+
+
+TEST CASE 3
+Input:
+1
+
+Expected Output:
+Sum of first 1 numbers = 1
+
+
+TEST CASE 4
+Input:
+20
+
+Expected Output:
+Sum of first 20 numbers = 210
+
+
+TEST CASE 5
+Input:
+0
+
+Expected Output:
+Sum of first 0 numbers = 0

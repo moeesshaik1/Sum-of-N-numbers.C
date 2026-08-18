@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+    int sum = 0;
+
+    printf("Program to Calculate Sum of N Numbers\n");
+
+    printf("Enter the value of N: ");
+    scanf("%d", &n);
+
+    if (n < 0)
+    {
+        printf("Please enter a positive number.\n");
+    }
+    else
+    {
+        for (i = 1; i <= n; i++)
+        {
+            sum = sum + i;
+        }
+
+        printf("Sum of first %d numbers = %d\n", n, sum);
+    }
+
+    printf("Program completed successfully.\n");
+
+    return 0;
+}
